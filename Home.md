@@ -72,13 +72,15 @@ The Watson Campaign Automation tool has been used to demonstrate the running of 
 Title - Run effective marketing campaigns on various channels by determining the right target audience
 
 How many times have we received offers over e-mail, sms or phone calls on products we are not interested in? 
-This not only wastes the time for prospective customers but there is a risk of the customer ignoring the message even when the product offer is something that could interest the customer.
+This wastes the time for prospective customers and adds to the risk of the customer ignoring the message even when the product offer is something that could interest the customer.
 
-Any marketing campaign must target the right audience for maximum effectiveness. This requires advanced analytics to be run on the various sources of data - customer purchase orders, customer browsing history, customer reviews etc. There are many channels on which a prospective customer can be contacted. A campaign automation tool can reduce the effort in running the marketing campaigns on various channels.
+Any marketing campaign must target the right audience for maximum effectiveness. This requires advanced analytics to be run on the various sources of data - customer purchase orders, customer browsing history, customer reviews and others. IBM Watson Studio is an analytics tool that can connect to variety of data sources and build models using Python, R or Scala using the data. IBM Watson Studio can be used to identify the right target audience.
 
-IBM Watson Studio is an analytics tool that can connect to variety of data sources and build models using Python, R or Scala using the data. IBM Watson Campaign Automation can be used to automate campaign across various channels.
+Once the target audience has been determined, there are many channels on which a prospective customer can be contacted - email, web, mobile apps, SMS, social, group messaging and more. A campaign automation tool can reduce the effort in running the marketing campaigns on various channels. IBM Watson Campaign Automation can be used to automate campaign across various channels.
 
 The code pattern hosted at https://github.com/IBM/run-campaigns-target-customers demonstrates the use of Watson Studio and Watson Campaign Automation to determine the target audience and run campaigns.
+
+Please visit the code pattern to run and deploy a marketing campaign solution.
 
 # Links
 
