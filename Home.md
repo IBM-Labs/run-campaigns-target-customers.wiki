@@ -42,7 +42,7 @@ The Watson Campaign Automation tool has been used to demonstrate the running of 
 
 # Flow
 
-![](images/architecture.png)
+![](https://github.com/IBM/run-campaigns-target-customers/blob/master/images/architecture.png)
 
   1.  The Object storage stores the data.
   2.  Data is utilized as csv files.
@@ -53,13 +53,11 @@ The Watson Campaign Automation tool has been used to demonstrate the running of 
 
 ## Included components
 
-* [Hyperledger Fabric](https://hyperledger-fabric.readthedocs.io/): Hyperledger Fabric is a platform for distributed ledger solutions underpinned by a modular architecture delivering high degrees of confidentiality, resiliency, flexibility and scalability.
+* [IBM Watson Studio](https://www.ibm.com/cloud/watson-studio): Analyze data using RStudio, Jupyter, and Python in a configured, collaborative environment that includes IBM value-adds, such as managed Spark.
 
-* [Docker](https://www.docker.com/): Docker is an open platform for developers and sysadmins to build, ship, and run distributed applications.
+* [IBM Cloud Object Storage](https://console.bluemix.net/catalog/infrastructure/cloud-object-storage): An IBM Cloud service that provides an unstructured cloud data store to build and deliver cost effective apps and services with high reliability and fast speed to market.
 
-* [Hyperledger Fabric Java SDK](https://github.com/hyperledger/fabric-sdk-java)
-
-## Featured technologies
+* [Watson campaign automation](https://www.ibm.com/in-en/marketplace/digital-marketing-and-lead-management): Smarter marketing automation across all digital channels, powered by Watson.## Featured technologies
 
 * [IBM Watson Studio](https://www.ibm.com/cloud/watson-studio): Analyze data using RStudio, Jupyter, and Python in a configured, collaborative environment that includes IBM value-adds, such as managed Spark.
 
