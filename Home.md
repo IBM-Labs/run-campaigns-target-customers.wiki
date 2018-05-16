@@ -20,7 +20,7 @@ This requires an integration between an analytics tool that determines the targe
 
 This pattern demonstrates how to integrate Watson Studio and Watson Campaign Automation to run marketing campaigns.
 
-By [Balaji Kadambi](https://www.linkedin.com/in/balaji-kadambi-1519223/)
+By [Balaji Kadambi](https://www.linkedin.com/in/balaji-kadambi-1519223/), [Manjula Hosurmath](https://www.linkedin.com/in/manjula-g-hosurmath-0b47031/)
 
 # Code
 
@@ -87,4 +87,9 @@ Please visit the code pattern to run and deploy a marketing campaign solution.
 * [Data Science](https://medium.com/ibm-data-science-experience/): Systems and scientific methods to analyze structured and unstructured data in order to extract knowledge and insights.
 
 * [Marketing automation](https://en.wikipedia.org/wiki/Marketing_automation): Software platforms and technologies designed for marketing departments and organizations to more effectively market on multiple channels online (such as email, social media, websites, etc.) and automate repetitive tasks.
+
+* [How to Identify and Analyze Your Target Market in 2018](https://www.bigcommerce.com/blog/target-market-analysis/)
+
+* [Laser Target Your Next Marketing Campaign with Audience Data and Predictive Analytics](https://www.ibm.com/communities/analytics/watson-analytics-blog/laser-target-your-next-marketing-campaign-with-audience-data-and-predictive-analytics/)
+* [The 7 Best Uses for Predictive Analytics in Multichannel Marketing](https://www.targetmarketingmag.com/article/7-best-uses-predictive-analytics-modeling-multichannel-marketing/all/)
 
