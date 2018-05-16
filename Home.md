@@ -42,7 +42,7 @@ The Watson Campaign Automation tool has been used to demonstrate the running of 
 
 # Flow
 
-![](https://github.com/IBM/blockchain-application-using-fabric-java-sdk/blob/master/images/architecture.png)
+![](images/architecture.png)
 
   1.  The Object storage stores the data.
   2.  Data is utilized as csv files.
