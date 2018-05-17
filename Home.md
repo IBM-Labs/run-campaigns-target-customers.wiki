@@ -36,7 +36,9 @@ https://youtu.be/_Nk4vjHsxfI
 
 # Overview
 
-The target audience for a marketing campaign can be determined by analyzing the customer purchases and browsing history. In this Watson Studio has been used to analyze the customer orders. The customers orders data was downloaded from - https://dataplatform.ibm.com/exchange/public/entry/view/f8ccaf607372882403a37d9019b3abf4. 
+The target audience for a marketing campaign can be determined by analyzing the customer purchases,browsing history, social media and other sources. In this pattern Watson Studio has been used to analyze the customer purchases. 
+
+The customers orders data was downloaded from - https://dataplatform.ibm.com/exchange/public/entry/view/f8ccaf607372882403a37d9019b3abf4. 
 
 The Watson Campaign Automation tool has been used to demonstrate the running of email campaigns. This patterns covers the integration aspect between Watson Studio and Watson Campaign Automation to build the complete end to end solution.
 
